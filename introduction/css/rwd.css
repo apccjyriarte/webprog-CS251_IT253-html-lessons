@@ -11,7 +11,6 @@ body {
 
 .grid-container {
   display: grid;
-  gap: 10px;
 }
 
 .header {
@@ -60,22 +59,23 @@ body {
 }
 
 .profile-pill-inside section > h2 {
-  font-size: clamp(1.25rem, 3vw, 1.75rem);
+  font-size: clamp(1.3rem, 3.2vw, 1.8rem);
 }
 
 .profile-grid {
+  gap: 20px;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   padding: 20px;
 }
 
-.profile-pill {
+.profile-pill,
+.profile-pill-personal {
   display: flex;
   flex-direction: column;
   padding: 20px;
   background-color: #ffffff;
   border-radius: 16px;
 }
-
 .profile-pill-inside {
   flex: 1;
   margin: 2px;
@@ -84,14 +84,13 @@ body {
   border-radius: 12px;
 }
 
-
 .gallery-pill {
   grid-column: 1 / -1;
   min-height: 20rem;
 }
 
 .about-photo-card {
-  width: min(100%, 240px);
+  width: 62%;
   margin: 0 auto 20px;
   padding: 8px;
   background-color: #eaf6fa;
@@ -104,13 +103,17 @@ body {
   height: auto;
   border-radius: 6px;
 }
-#education > li {
-  font-size: 100%;
+#education .education-info {
+  font-size: 150%;
   text-align: center;
 }
-#education > p {
-  font-size: 50%;
+
+#education .education-note {
+  font-size: 70%;
   text-align: center;
+}
+#experience li {
+  font-size: 110%;
 }
 
 .gallery-photo {
@@ -123,18 +126,24 @@ body {
 
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(20px, 200rem));
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
   gap: 16px;
 }
-
+.games-gallery-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+}
 .games-gallery-grid .game-card > p {
-  font-size: 15px;
+  font-size: 20px;
   text-align: center;
 }
-.game-photo {
+.profile-pill-personal .game-photo {
   display: block;
-  width: 100%;
+  width: 80%;
   height: auto;
+  margin: 0 auto;
   border-radius: 8px;
 }
 
