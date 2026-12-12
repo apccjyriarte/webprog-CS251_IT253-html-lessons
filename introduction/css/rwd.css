@@ -87,6 +87,7 @@ body {
 
 .gallery-pill {
   grid-column: 1 / -1;
+  min-height: 20rem;
 }
 
 .about-photo-card {
@@ -120,12 +121,12 @@ body {
   border-radius: 8px;
 }
 
-.gallery-grid,
-.games-gallery-grid {
+.gallery-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(20px, 200rem));
   gap: 16px;
 }
+
 .games-gallery-grid .game-card > p {
   font-size: 15px;
   text-align: center;
