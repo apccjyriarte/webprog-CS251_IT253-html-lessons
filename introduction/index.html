@@ -64,15 +64,11 @@
         <li>I like to play video games (mainly adventure or mmorpgs) and reading manga .</li>
       </ul>
       <h2>Games I've Recently Tried:</h2>
-      <div class="games-gallery-grid">
-        <div class="game-card">
-          <img class="game-photo" src="https://github.com/apccjyriarte/webprog-CS251_IT253-html-lessons/blob/main/home/GOW.jpg?raw=true" alt="God of War">
-          <p>God of War</p>
-        </div>
-        <div class="game-card">
-          <img class="game-photo" src="https://github.com/apccjyriarte/webprog-CS251_IT253-html-lessons/blob/main/home/spiderman%20remastered%20image.jpg?raw=true" alt="Spider-Man Remastered">
-          <p>Marvel's Spider-Man Remastered</p>
-        </div>
+      <div id="app2" class="games-gallery-grid">
+        <figure class="game-card" v-for="x in ManyGames" :key="x.name">
+          <img class="game-photo" :src="x.url" :alt="x.name">
+          <figcaption>{{ x.name }}</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -91,13 +87,18 @@
     <section id="gallery">
       <h2>Picture Gallery</h2>
       <div class="gallery-grid">
-        <img class="gallery-photo" src="https://github.com/apccjyriarte/webprog-CS251_IT253-html-lessons/blob/main/home/3.JPG?raw=true" alt="Gallery photo 1">
-        <img class="gallery-photo" src="https://github.com/apccjyriarte/webprog-CS251_IT253-html-lessons/blob/feature/2_CJY_customize_my_website/home/1.JPG?raw=true" alt="Gallery photo 2">
-        <img class="gallery-photo" src="https://github.com/apccjyriarte/webprog-CS251_IT253-html-lessons/blob/feature/2_CJY_customize_my_website/home/4.jpg?raw=true" alt="Gallery photo 3">
+        <div id="app">
+          <figure v-for="x in PhotoGallery" :key="x.name">
+            <img class="gallery-photo" :src="x.url" :alt="x.name">
+          </figure>
+        </div>
       </div>
     </section>
   </div>
   </div>
 </div>
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/gamegallery.js"></script>
 </body>
 </html>

@@ -124,27 +124,43 @@ body {
   border-radius: 8px;
 }
 
-.gallery-grid {
+.gallery-grid #app {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
   gap: 16px;
 }
+
+.gallery-grid #app figure {
+  margin: 0;
+}
+
 .games-gallery-grid {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: 1fr;
   gap: 16px;
   padding: 20px;
 }
-.games-gallery-grid .game-card > p {
-  font-size: 20px;
-  text-align: center;
+
+.games-gallery-grid .game-card {
+  min-width: 0;
+  margin: 0;
+  padding: 12px;
+  background-color: #caf7ff;
+  border-radius: 12px;
 }
-.profile-pill-personal .game-photo {
+
+.games-gallery-grid .game-photo {
   display: block;
-  width: 80%;
-  height: auto;
-  margin: 0 auto;
+  width: 100%;
+  height: clamp(240px, 30vw, 360px);
+  object-fit: contain;
   border-radius: 8px;
+}
+
+.games-gallery-grid figcaption {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 1.25rem;
 }
 
 @media (max-width: 599px) {
